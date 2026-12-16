@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:44:17.710111",
+  "generated_at": "2026-12-16T22:22:53.395428",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -1774,6 +1774,58 @@
           "zone": 1,
           "training_load": 43.43821,
           "decoupling": -1.3859714
+        }
+      ]
+    },
+    {
+      "activity_id": "i223639034",
+      "date": "2026-12-16",
+      "type": "VirtualRide",
+      "name": "IntervalCoach - \uc9c0\uad6c\ub825 \ucf00\uc774\ub358\uc2a4 \ud6c8\ub828",
+      "interval_summary": [
+        "1x 15m2s 150w",
+        "1x 1h35m 182w",
+        "1x 9s 110w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "902s@150w89rpm",
+          "duration_secs": 902,
+          "avg_power": 150,
+          "max_power": 291,
+          "avg_hr": 135,
+          "max_hr": 149,
+          "avg_cadence": 88.55432,
+          "zone": 2,
+          "training_load": 9.262136,
+          "decoupling": -11.544878
+        },
+        {
+          "type": "WORK",
+          "label": "5700s@182w94rpm",
+          "duration_secs": 5700,
+          "avg_power": 182,
+          "max_power": 394,
+          "avg_hr": 146,
+          "max_hr": 163,
+          "avg_cadence": 94.002106,
+          "zone": 2,
+          "training_load": 84.8388,
+          "decoupling": 0.23001109
+        },
+        {
+          "type": "WORK",
+          "label": "9s@110w62rpm",
+          "duration_secs": 9,
+          "avg_power": 110,
+          "max_power": 146,
+          "avg_hr": 148,
+          "max_hr": 149,
+          "avg_cadence": 61.77778,
+          "zone": 1,
+          "training_load": 0.1225,
+          "decoupling": -6.4150352
         }
       ]
     }
