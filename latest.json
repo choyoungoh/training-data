@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-17T08:52:24.741141",
+    "last_updated": "2026-12-17T15:31:11.630599",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -130,7 +130,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 29.1
+        "value": 30.7
       }
     },
     "signal_summary": {
@@ -191,10 +191,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 92.21,
-      "atl": 63.13,
-      "tsb": 29.08,
-      "ramp_rate": -6.31,
+      "ctl": 91.8,
+      "atl": 61.06,
+      "tsb": 30.74,
+      "ramp_rate": -6.72,
       "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
@@ -260,7 +260,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 2512,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -615,13 +615,13 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 1.6,
-          "hard_sessions_planned": 3,
+          "planned_tss_delta": 1.82,
+          "hard_sessions_planned": 4,
           "current_week_hard_days_completed": 0,
-          "current_week_hard_days_total": 3,
+          "current_week_hard_days_total": 4,
           "race_proximity": null,
           "next_week_load": 0.9,
-          "plan_coverage_current_week": 0.6,
+          "plan_coverage_current_week": 0.8,
           "plan_coverage_next_week": 1.2
         },
         "data_quality": "good",
@@ -655,13 +655,13 @@
     "p_max": 885,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-17T08:52:24.739917",
+    "calculation_timestamp": "2026-12-17T15:31:11.629433",
     "data_quality": {
       "hrv_data_points": 1,
       "rhr_data_points": 1,
       "activities_7d": 2,
       "activities_28d": 19,
-      "planned_workouts_7d": 8,
+      "planned_workouts_7d": 9,
       "ftp_history_days": {
         "indoor": 0,
         "outdoor": 0
@@ -4240,7 +4240,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 2512,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -4265,6 +4265,20 @@
       "has_terrain": false,
       "start_time": "17:00",
       "description": "Warmup\n- 15m ramp 45-75%\n\nMain Set\n- Low 38m 63%\n- Cruise 77m 63-68%\n\nCooldown\n- 10m ramp 65-45%\n\n[Weekly Plan - Base \u00b7 type:enduranceFatMax]"
+    },
+    {
+      "id": 170123125,
+      "date": "2026-12-17",
+      "name": "IntervalCoach - \uc810\uc9c4\uc801 \uc9c0\uad6c\ub825",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 66,
+      "duration_hours": 1.5,
+      "duration_formatted": "1h30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "17:00",
+      "description": "Warmup\n- 4m40 50%\n- 4m40 55%\n- 4m40 60%\n\nMain Set\n- Low 22m 65%\n- Mid 22m 69%\n- Upper 23m 73%\n\nCooldown\n- 3m 60%\n- 3m 55%\n- 3m 50%"
     },
     {
       "id": 152048431,
@@ -4757,12 +4771,12 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 31,
+    "attempted": 32,
     "success": 10,
     "patternA": 10,
     "patternB": 0,
     "bail_no_workout_doc": 0,
-    "bail_no_match": 21
+    "bail_no_match": 22
   },
   "weekly_summary": {
     "total_training_hours": 7.61,
