@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-19T02:39:09.048361",
+    "last_updated": "2026-12-19T08:34:15.941125",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -653,7 +653,7 @@
     "p_max": 883,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-19T02:39:09.047179",
+    "calculation_timestamp": "2026-12-19T08:34:15.939923",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
@@ -4242,13 +4242,13 @@
       "name": "IntervalCoach - \uc720\uc0b0\uc18c \uc9c0\uad6c\ub825",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 228,
+      "planned_tss": 236,
       "duration_hours": 4.92,
       "duration_formatted": "4h55m",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "07:00",
-      "description_preview": "Warmup\n- 15m ramp 115-179w\nMain Set"
+      "description_preview": "Warmup\n- 15m ramp 45-70%\nMain Set"
     }
   ],
   "workout_summary_stats": {
