@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:18:53.081456",
+  "generated_at": "2026-12-22T12:52:32.790898",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -1487,6 +1487,26 @@
           "zone": 1,
           "training_load": 87.97559,
           "decoupling": -1.0947688
+        }
+      ]
+    },
+    {
+      "activity_id": "i226313758",
+      "date": "2026-12-22",
+      "type": "Ride",
+      "name": "IntervalCoach - \uc9c0\uad6c\ub825 \ub77c\uc774\ub529",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 7831,
+          "avg_power": 105,
+          "max_power": 382,
+          "avg_hr": 131,
+          "max_hr": 168,
+          "avg_cadence": 62.133266,
+          "zone": 1,
+          "training_load": 38.65024
         }
       ]
     }
